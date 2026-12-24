@@ -34,6 +34,8 @@ The project is powered by [scikit-build-core](https://github.com/scikit-build/sc
 | Linux   | x86_64  | 64  | musl >= 1.2    | v20.14.0    |
 | Linux   | aarch64 | 64  | glibc >= 2.28  | v20.13.0    |
 | Linux   | aarch64 | 64  | musl >= 1.2    | v22.13.1    |
+| Linux   | riscv64 | 64  | glibc >= 2.39  | v24.22.2    |
+| Linux   | riscv64 | 64  | musl >= 1.2    | v24.22.2    |
 | macOS   | x86_64  | 64  | >= macOS-13.5  | v18.18.0    |
 | macOS   | arm64   | 64  | >= macOS-13.5  | v20.11.1    |
 | Windows | amd64   | 64  |                | v18.18.0    |
